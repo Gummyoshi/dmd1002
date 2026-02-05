@@ -1,0 +1,359 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="29.3.7">
+  <diagram name="Page-1" id="YqvUQVlGC8-fiLqSOXgO">
+    <mxGraphModel dx="702" dy="422" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="alkjeV3l1zqzkpNw9lll-4" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="You are a scientist fighting an alien invasion getting out of work for the night. You notice a strange man behind you" vertex="1">
+          <mxGeometry height="90" width="135" x="358" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-6" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-5" value="&lt;div&gt;Short way&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-8" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-7" value="Long way">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-3" parent="1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="Do you take the long way home or the short way home?" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-19" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-16" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="160" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-5" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="The man followed you home. You try to dash inside your house, but the man closes distance instantly and pushes you and himself inside" vertex="1">
+          <mxGeometry height="110" width="120" x="160" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-10" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-7" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="You get home, lay down to go to bed, but are awoken by a tapping on the window" vertex="1">
+          <mxGeometry height="85" width="120" x="560" y="97.5" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-12" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="alkjeV3l1zqzkpNw9lll-11" value="Check it out">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="565" y="200" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-14" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="alkjeV3l1zqzkpNw9lll-13" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="740" y="250" />
+              <mxPoint x="740" y="300" />
+              <mxPoint x="730" y="300" />
+            </Array>
+            <mxPoint x="685" y="200" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-15" connectable="0" parent="alkjeV3l1zqzkpNw9lll-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Ignore it" vertex="1">
+          <mxGeometry relative="1" x="-0.4684" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-9" parent="1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="Do you ignore it or go to check it out?" vertex="1">
+          <mxGeometry height="60" width="120" x="560" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-17" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-11" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="There is a figure crouched in your windowsill. You try to hide, but he sees you. He smashes through the window, diving into your living room." vertex="1">
+          <mxGeometry height="120" width="120" x="358" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-63" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-62" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-13" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="Your anxiety keeps you awake. The weapon that your team is unleashing tomorrow will mean the end of the alien invasion, but everything needs to go to plan. You eventually fall asleep." vertex="1">
+          <mxGeometry height="160" width="120" x="670" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-16" parent="1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="Do you attack him or yell and ask what he&#39;s doing?" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-24" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-23" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-26" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-25" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-27" connectable="0" parent="alkjeV3l1zqzkpNw9lll-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Deny" vertex="1">
+          <mxGeometry relative="1" x="-0.2625" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-29" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-28" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="418" y="570" />
+              <mxPoint x="105" y="570" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-30" connectable="0" parent="alkjeV3l1zqzkpNw9lll-29" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Admit" vertex="1">
+          <mxGeometry relative="1" x="0.0646" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-23" parent="1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="Do you deny what he&#39;s saying or admit that tomorrow will be the end of the war?" vertex="1">
+          <mxGeometry height="70" width="120" x="358" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-32" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-31" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-25" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="He threatens you, saying it&#39;ll be nicer if we do this the easy way" vertex="1">
+          <mxGeometry height="65" width="120" x="530" y="467.5" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-43" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-42" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-28" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="He tells you that if you swap out the lethal chemical in the weapon for the one he&#39;s holding, you&#39;ll be granted immortality." vertex="1">
+          <mxGeometry height="102.5" width="130" x="60" y="588.75" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-34" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-33" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-41" connectable="0" parent="alkjeV3l1zqzkpNw9lll-34" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Deny" vertex="1">
+          <mxGeometry relative="1" x="-0.2" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-52" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="alkjeV3l1zqzkpNw9lll-28" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="190" y="610" />
+            </Array>
+            <mxPoint x="320" y="920" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-54" connectable="0" parent="alkjeV3l1zqzkpNw9lll-52" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Admit&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2757" y="4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-31" parent="1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="Do you deny again or tell the truth?" vertex="1">
+          <mxGeometry height="60" width="120" x="510" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-36" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-35" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-33" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="He breaks your arm and threatens you one final time" vertex="1">
+          <mxGeometry height="60" width="120" x="680" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-38" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-37" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-40" connectable="0" parent="alkjeV3l1zqzkpNw9lll-38" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Deny" vertex="1">
+          <mxGeometry relative="1" x="-0.04" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-56" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="alkjeV3l1zqzkpNw9lll-28" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="570" y="697" />
+              <mxPoint x="570" y="660" />
+              <mxPoint x="190" y="660" />
+            </Array>
+            <mxPoint x="420" y="950" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-57" connectable="0" parent="alkjeV3l1zqzkpNw9lll-56" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Admit" vertex="1">
+          <mxGeometry relative="1" x="-0.4191" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-35" parent="1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="Deny again or tell the truth?" vertex="1">
+          <mxGeometry height="60" width="120" x="670" y="666.88" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-37" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="He kills you" vertex="1">
+          <mxGeometry height="60" width="120" x="670" y="760.3199999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-39" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="alkjeV3l1zqzkpNw9lll-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-49" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-48" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-50" connectable="0" parent="alkjeV3l1zqzkpNw9lll-49" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Accept" vertex="1">
+          <mxGeometry relative="1" x="-0.1583" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-104" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-25" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="760" />
+              <mxPoint x="220" y="640" />
+              <mxPoint x="490" y="640" />
+              <mxPoint x="490" y="550" />
+              <mxPoint x="560" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-105" connectable="0" parent="alkjeV3l1zqzkpNw9lll-104" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Deny" vertex="1">
+          <mxGeometry relative="1" x="-0.1793" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-42" parent="1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="Do you accept the offer or reject it?" vertex="1">
+          <mxGeometry height="60" width="120" x="65" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-59" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-58" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-48" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="He hands you the vial, saying there will be severe consequences if you don&#39;t follow through with your promise. You fall asleep with a broken entrance to your house" vertex="1">
+          <mxGeometry height="140" width="120" x="65" y="856.56" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-87" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-58" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-86" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-58" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="You show up at the bomb site the next day, with everyone ready to unleash the weapon that will wipe out the evil intruders from your planet" vertex="1">
+          <mxGeometry height="110" width="120" x="230" y="871.56" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-67" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-62" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-66" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-62" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="You wake up and travel to the bomb site. Five minutes before launch, you hear a loud CRASH come from the hallway. The leader of the aliens has made it into the base to stop the launch." vertex="1">
+          <mxGeometry height="160" width="120" x="880" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-69" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-66" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-68" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-70" connectable="0" parent="alkjeV3l1zqzkpNw9lll-69" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Hand to hand combat" vertex="1">
+          <mxGeometry relative="1" x="0.0036" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-73" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-66" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-72" value="Pick up the gun">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-66" parent="1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="Do you dive for the security guards gun to stop him, or try your best at hand to hand combat?" vertex="1">
+          <mxGeometry height="80" width="120" x="880" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-68" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="You move up to swing on their leader, but get your head taken clean off your shoulders by his overwhelming strength. You have died" vertex="1">
+          <mxGeometry height="135" width="120" x="1155" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-71" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a20025;fontColor=#ffffff;strokeColor=#6F0000;" value="ENDING 1" vertex="1">
+          <mxGeometry height="80" width="80" x="1175" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-75" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-72" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-74" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-72" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="You dive for the gun and grab it. You have the enemy in your sights, but he begs for mercy" vertex="1">
+          <mxGeometry height="86.25" width="120" x="880" y="713.75" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-77" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-76" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-78" connectable="0" parent="alkjeV3l1zqzkpNw9lll-77" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Spare him" vertex="1">
+          <mxGeometry relative="1" x="0.1315" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-84" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-83" value="Kill him">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1140" y="830" />
+              <mxPoint x="1140" y="830" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-74" parent="1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="Do you spare him, or take the shot?" vertex="1">
+          <mxGeometry height="60" width="120" x="1080" y="726.875" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-80" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-76" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-79" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-76" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="He dismantles the bomb, swapping your chemicals out for his own. The bomb still launches, but when it detonates, your entire species is killed, including you" vertex="1">
+          <mxGeometry height="123.13" width="120" x="1300" y="695.31" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-79" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="Over the next 5 years, the aliens mine the planet of every valuable resource, and leave it for dust. No life is seen on the planet for another 100 years." vertex="1">
+          <mxGeometry height="126.88" width="120" x="1300" y="833.1199999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-81" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a20025;fontColor=#ffffff;strokeColor=#6F0000;" value="ENDING 2" vertex="1">
+          <mxGeometry height="80" width="80" x="1320" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-82" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a20025;fontColor=#ffffff;strokeColor=#6F0000;" value="ENDING 3" vertex="1">
+          <mxGeometry height="80" width="80" x="1100" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-83" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="As the bullets hit him, he takes one final swing at you. It ruptures your organs, but before the light fades from your eyes, you see the bomb lift off. You&#39;ve defended your planet. Your people will live to see another day, even though you may not" vertex="1">
+          <mxGeometry height="186.88" width="120" x="1080" y="833.12" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-85" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a20025;fontColor=#ffffff;strokeColor=#6F0000;" value="ENDING 4" vertex="1">
+          <mxGeometry height="80" width="80" x="690" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-89" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-86" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-88" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-91" connectable="0" parent="alkjeV3l1zqzkpNw9lll-89" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="-0.175" y="1" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-98" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-86" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-97" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="730" />
+              <mxPoint x="630" y="730" />
+              <mxPoint x="630" y="1008" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-99" connectable="0" parent="alkjeV3l1zqzkpNw9lll-98" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="No" vertex="1">
+          <mxGeometry relative="1" x="-0.305" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-86" parent="1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="Do you swap the chemicals when no one is looking?" vertex="1">
+          <mxGeometry height="60" width="120" x="230" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-93" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-88" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-92" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-88" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="The rocket launches into the sky, and the cheering of crowds slowly turns to cries as your species begins to die off. You remain standing, sobbing in place, knowing you will live forever to see all of them die." vertex="1">
+          <mxGeometry height="175" width="120" x="400" y="760.3199999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-95" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-92" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-94" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-92" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="The aliens walk past you amazed that you actually betrayed your entire species." vertex="1">
+          <mxGeometry height="60" width="120" x="400" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-94" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="15 years later, you sit on your balcony, the same age as you were when the bomb went off, peacefully drinking coffee over a city that never wakes." vertex="1">
+          <mxGeometry height="122.5" width="120" x="400" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-96" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a20025;fontColor=#ffffff;strokeColor=#6F0000;" value="ENDING 5" vertex="1">
+          <mxGeometry height="80" width="80" x="540" y="1061.25" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-101" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-97" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="alkjeV3l1zqzkpNw9lll-66" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="850" />
+              <mxPoint x="870" y="850" />
+              <mxPoint x="870" y="610" />
+            </Array>
+            <mxPoint x="540" y="1482.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-97" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="One minute before the bomb goes off, you realize that you will not give up your entire species just so you can live. Unfortunately, the aliens have accounted for this. An alien ambush team has made their way into the control chamber, and the leader of them now stands before you." vertex="1">
+          <mxGeometry height="255" width="120" x="810" y="907.5" as="geometry" />
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-102" edge="1" parent="1" source="alkjeV3l1zqzkpNw9lll-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="alkjeV3l1zqzkpNw9lll-20" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="280" as="sourcePoint" />
+            <mxPoint x="305" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-103" connectable="0" parent="alkjeV3l1zqzkpNw9lll-102" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Attack him&amp;nbsp;&lt;div&gt;OR&lt;br&gt;&lt;div&gt;yell&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0286" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alkjeV3l1zqzkpNw9lll-20" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="He punches you. He explains he&#39;s the commander of the alien army, and he knows that you&#39;re going to detonate a chemical bomb that kills all the aliens the next day" vertex="1">
+          <mxGeometry height="140" width="130" x="175" y="390" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
